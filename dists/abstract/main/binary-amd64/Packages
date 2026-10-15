@@ -69,18 +69,18 @@ Description: Utile OS Default GNOME Configurations
  This package is installed by default in Utile OS.
 
 Package: utile-gnome-shell-extensions
-Version: 26.0
+Version: 26.0.1
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 8128
-Depends: gnome-shell, gnome-browser-connector, gnome-shell-extension-gsconnect, gnome-shell-extension-gsconnect-browsers
+Installed-Size: 8596
+Depends: gnome-shell, gnome-browser-connector, gnome-shell-extension-gsconnect, gnome-shell-extension-gsconnect-browsers, dconf-gsettings-backend | gsettings-backend
 Priority: optional
 Section: utils
-Filename: pool/main/u/utile-gnome-shell-extensions/utile-gnome-shell-extensions_26.0_all.deb
-Size: 2721822
-SHA256: a7499a51018cad364368b105cac1adc4aaf835866854f28308132cd3625fdacf
-SHA1: 3e310f281f2ff21d651d0f72aa4fb67f3db3c9a3
-MD5sum: 56dccbb0953fcb13198b84ae007d6779
+Filename: pool/main/u/utile-gnome-shell-extensions/utile-gnome-shell-extensions_26.0.1_all.deb
+Size: 2782542
+SHA256: 246dfa7b85796d2e702e56e81c8669df047a0b537428a443e2caed8a1241360b
+SHA1: 02b6e45f7960280b6bca7c1227ff6ff2ca8f1120
+MD5sum: 77e5aed62ed12ab85101b094d76211f4
 Description: Utile OS Default GNOME Shell Extensions
 
 Package: utile-grub-theme
