@@ -13,6 +13,65 @@ SHA1: 22e37e7f64824d81eb369079ae42e5ad408a9f2a
 MD5sum: 4b31a0672b9744e07a34182a0a8d4e22
 Description: A simple C utility that creates a template GNOME shell extension or GTK4 application
 
+Package: gir1.2-blur-1.0
+Source: gnome-rounded-blur
+Version: 1.0.2-1utile1
+Architecture: amd64
+Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
+Installed-Size: 14
+Depends: gir1.2-gobject-2.0, libblur-effect-1.0-1 (>= 1.0.2)
+Homepage: https://github.com/kancko/gnome-rounded-blur
+Priority: optional
+Section: introspection
+Filename: pool/main/g/gnome-rounded-blur/gir1.2-blur-1.0_1.0.2-1utile1_amd64.deb
+Size: 2624
+SHA256: 7988eb34bc358b967c36493de1b14602d5e3f0d215df239ba8a5700b6d4b5648
+SHA1: 3f3fad8f430c8aff4f72594f11103432963f051c
+MD5sum: ae99a527d110b6e54bdcc355df378cc2
+Description: GObject introspection data for the GNOME Rounded Blur
+ Includes .typelib files for the GNOME Rounded Blur library.
+
+Package: gnome-rounded-blur-dev
+Source: gnome-rounded-blur
+Version: 1.0.2-1utile1
+Architecture: amd64
+Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
+Installed-Size: 28
+Depends: gir1.2-blur-1.0 (= 1.0.2-1utile1), gir1.2-gobject-2.0-dev
+Provides: gir1.2-blur-1.0-dev (= 1.0.2-1utile1)
+Homepage: https://github.com/kancko/gnome-rounded-blur
+Priority: optional
+Section: libdevel
+Filename: pool/main/g/gnome-rounded-blur/gnome-rounded-blur-dev_1.0.2-1utile1_amd64.deb
+Size: 3878
+SHA256: ec1b7a3d81e999d882ccdcfa61f55fbf745aaa401f158269ce870287bc6eecad
+SHA1: 7fe8d05e62f9a87b2b9ca0a747335f6b69683880
+MD5sum: ca7f1c67bae16607cd6c866edc6feebe
+Description: development files for gnome-rounded-blur
+ This package contains the headers, linker symlink, pkg-config file, and
+ GObject Introspection metadata needed to develop against gnome-rounded-blur.
+
+Package: libblur-effect-1.0-1
+Source: gnome-rounded-blur
+Version: 1.0.2-1utile1
+Architecture: amd64
+Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
+Installed-Size: 53
+Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libmutter-18-0 (>= 47.0)
+Recommends: gir1.2-blur-1.0
+Homepage: https://github.com/kancko/gnome-rounded-blur
+Priority: optional
+Section: libs
+Filename: pool/main/g/gnome-rounded-blur/libblur-effect-1.0-1_1.0.2-1utile1_amd64.deb
+Size: 12112
+SHA256: 02748ed4c4a6e1df92a73057f4829d0529dea1613d9e17a9a1fa08c41539ec68
+SHA1: 15258f5ebfa131cdb67acc51434c8318b7c71826
+MD5sum: 265f1b8faab6fab829f6de63d340fb7b
+Description: library providing corner radius support for GNOME extensions
+ This is basically just copy of ShellBlurEffect with corner mask and
+ different GIR namespace (Blur). It also includes the runtime GObject
+ Introspection typelib for applications that load the API.
+
 Package: utile-calamares-settings
 Version: 3
 Architecture: all
@@ -36,51 +95,53 @@ Description: Utile OS Calamares Settings and Branding
  GNOME desktop environment.
 
 Package: utile-desktop
-Version: 26.0.2
+Version: 26.0.3
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
 Installed-Size: 7
-Depends: base-files, fastfetch, nala, utile-gnome-defaults, utile-gnome-shell-extensions, utile-grub-theme, utile-keyring, utile-music, utile-wallpapers
+Depends: base-files
+Recommends: fastfetch, nala, utile-gnome-defaults, utile-gnome-shell-extensions, utile-grub-theme, utile-keyring, utile-music, utile-wallpapers
 Priority: optional
 Section: metapackages
-Filename: pool/main/u/utile-desktop/utile-desktop_26.0.2_all.deb
-Size: 1270
-SHA256: 77d272d7e21804bfcb41caf462e23bad10c3e984aa54f2b7d9cd9167609ff893
-SHA1: 2370ff0461dcd51e9d447d946febaf1b9cc3bd87
-MD5sum: f3e698d30e15a38bec4ed9dfdf9483d3
+Filename: pool/main/u/utile-desktop/utile-desktop_26.0.3_all.deb
+Size: 1314
+SHA256: e82d9e4383d611b3a2429a7dcdfe989f772c7c9a1038f60faf97e196b708bb06
+SHA1: 65b2bce0fb3455a2465cafd8dd1a12460750dddd
+MD5sum: 60c83a5bc61a05639c6120e01f8fb883
 Description: Utile Desktop metapackage
 
 Package: utile-gnome-defaults
-Version: 26.0.17
+Version: 26.0.18
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
 Installed-Size: 169
 Depends: gnome-shell, pulseaudio-utils, yaru-theme-sound
 Priority: optional
 Section: x11
-Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.17_all.deb
-Size: 27808
-SHA256: 24b737d6720ec1645e50fbec297bf4398f0b124d358293987ac612ab1bb64fcf
-SHA1: 2b59d7c8794eb690b1e0998bcab13a65f6104836
-MD5sum: c658870e40949777e01e6882a4c4de63
+Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.18_all.deb
+Size: 28038
+SHA256: 66d0b67e7ee02847f8db602ba732452a3b8469c0d14c3ebf08cae0e3b3cf2888
+SHA1: edbfd511e76f284ae328a7aa215693fa2b32b3ff
+MD5sum: 7f55954d97e63d7c2ea3e56205c5dd1c
 Description: Utile OS Default GNOME Configurations
  Includes default user settings and most UI/UX modifications for Utile OS.
  .
  This package is installed by default in Utile OS.
 
 Package: utile-gnome-shell-extensions
-Version: 26.0.1
+Version: 26.0.2
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
 Installed-Size: 8596
-Depends: gnome-shell, gnome-browser-connector, gnome-shell-extension-gsconnect, gnome-shell-extension-gsconnect-browsers, dconf-gsettings-backend | gsettings-backend
+Depends: gnome-shell, libblur-effect-1.0-1, dconf-gsettings-backend | gsettings-backend
+Recommends: gnome-browser-connector, gnome-shell-extension-gsconnect, gnome-shell-extension-gsconnect-browsers
 Priority: optional
 Section: utils
-Filename: pool/main/u/utile-gnome-shell-extensions/utile-gnome-shell-extensions_26.0.1_all.deb
-Size: 2782542
-SHA256: 246dfa7b85796d2e702e56e81c8669df047a0b537428a443e2caed8a1241360b
-SHA1: 02b6e45f7960280b6bca7c1227ff6ff2ca8f1120
-MD5sum: 77e5aed62ed12ab85101b094d76211f4
+Filename: pool/main/u/utile-gnome-shell-extensions/utile-gnome-shell-extensions_26.0.2_all.deb
+Size: 2782676
+SHA256: 9fb8c349b69148a380838b5fb3a33ebc95e5fe3b4d0a148b6484672024e04b9c
+SHA1: 36eb391f803d029f09c984168e732950ab0c0c1e
+MD5sum: 01ca871369906df346fc496da960ff8b
 Description: Utile OS Default GNOME Shell Extensions
 
 Package: utile-grub-theme
