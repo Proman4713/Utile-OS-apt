@@ -1,3 +1,29 @@
+Package: base-files
+Version: 14ubuntu6utile7.6
+Architecture: amd64
+Essential: yes
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 496
+Pre-Depends: awk
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)
+Breaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)
+Replaces: base, dpkg (<= 1.15.0), miscutils
+Provides: base, usr-is-merged
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Filename: pool/main/b/base-files/base-files_14ubuntu6utile7.6_amd64.deb
+Size: 108566
+SHA256: c1e0ba6a63e97cc281766047f7ab51aef7e9693e2d61da09608a514653f49d9d
+SHA1: 1e50090f450a3f425369816f36a5774b11e695cd
+MD5sum: 560a9ae27a7e42c6e2883aa2d46c0214
+Description: Debian base system miscellaneous files
+ This package contains the basic filesystem hierarchy of a Debian system, and
+ several important miscellaneous files, such as /etc/debian_version,
+ /etc/host.conf, /etc/issue, /etc/motd, /etc/profile, and others,
+ and the text of several common licenses in use on Debian systems.
+Original-Maintainer: Santiago Vila <sanvila@debian.org>
+
 Package: create-gnome-project
 Version: 1.2.1
 Architecture: amd64
@@ -71,6 +97,28 @@ Description: library providing corner radius support for GNOME extensions
  This is basically just copy of ShellBlurEffect with corner mask and
  different GIR namespace (Blur). It also includes the runtime GObject
  Introspection typelib for applications that load the API.
+
+Package: motd-news-config
+Source: base-files
+Version: 14ubuntu6utile7.6
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 52
+Breaks: base-files (<< 11ubuntu11)
+Replaces: base-files (<< 11ubuntu11)
+Priority: optional
+Section: admin
+Filename: pool/main/b/base-files/motd-news-config_14ubuntu6utile7.6_all.deb
+Size: 38458
+SHA256: 2231b10897ea94157a6a11f795516d1fa8c186f69a34ed796db3a0b1452d7a6a
+SHA1: 24e28a25127b54da2131a861e9795ac9c8a06222
+MD5sum: 9aa06555a707a4d534306ac806f29f02
+Description: Configuration for motd-news shipped in base-files
+ This package contains the configuration read by the motd-news script
+ shipped in the base-files package.
+ .
+ Install this package if you want motd-news to be enabled.
+Original-Maintainer: Santiago Vila <sanvila@debian.org>
 
 Package: utile-calamares-settings
 Version: 3
