@@ -159,18 +159,18 @@ MD5sum: 60c83a5bc61a05639c6120e01f8fb883
 Description: Utile Desktop metapackage
 
 Package: utile-gnome-defaults
-Version: 26.0.18
+Version: 26.0.20
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 169
+Installed-Size: 171
 Depends: gnome-shell, pulseaudio-utils, yaru-theme-sound
 Priority: optional
 Section: x11
-Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.18_all.deb
-Size: 28038
-SHA256: 66d0b67e7ee02847f8db602ba732452a3b8469c0d14c3ebf08cae0e3b3cf2888
-SHA1: edbfd511e76f284ae328a7aa215693fa2b32b3ff
-MD5sum: 7f55954d97e63d7c2ea3e56205c5dd1c
+Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.20_all.deb
+Size: 28758
+SHA256: 51517f9fb8d544a274c683d78a3ba893b02f5b8e5c5c95fd172cff2bd9f6d0ef
+SHA1: 339eca88a382740664b6032ba5bb410339e1c06d
+MD5sum: 8f09fb2272809d2a0b9d4a5b3ecfb417
 Description: Utile OS Default GNOME Configurations
  Includes default user settings and most UI/UX modifications for Utile OS.
  .
