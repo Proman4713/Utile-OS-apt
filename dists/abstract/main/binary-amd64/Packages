@@ -1,9 +1,9 @@
 Package: base-files
-Version: 14ubuntu6utile7.7
+Version: 14ubuntu6utile7.11
 Architecture: amd64
 Essential: yes
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
-Installed-Size: 494
+Installed-Size: 501
 Pre-Depends: awk
 Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)
 Breaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)
@@ -12,11 +12,11 @@ Provides: base, usr-is-merged
 Multi-Arch: foreign
 Priority: required
 Section: admin
-Filename: pool/main/b/base-files/base-files_14ubuntu6utile7.7_amd64.deb
-Size: 108274
-SHA256: b94a039ffc97be5bda8a365a4262089f1e1a3ba65535585faafb6b4b3e16271c
-SHA1: 7f55ac4b7517ad4d241486a84faaeb41dd07f12d
-MD5sum: ecc69e50a1c13484da21a8bcd74378b3
+Filename: pool/main/b/base-files/base-files_14ubuntu6utile7.11_amd64.deb
+Size: 109714
+SHA256: 3f14bf1ffc8d00946b98935a26e7cdcb753060759a953aace544a989a352b575
+SHA1: e81483ea22a7e38ecec1baddb8264ac7a510fbc2
+MD5sum: fabff17a63e3e7c7f9233273307e7e0c
 Description: Debian base system miscellaneous files
  This package contains the basic filesystem hierarchy of a Debian system, and
  several important miscellaneous files, such as /etc/debian_version,
@@ -56,6 +56,35 @@ SHA1: 3f3fad8f430c8aff4f72594f11103432963f051c
 MD5sum: ae99a527d110b6e54bdcc355df378cc2
 Description: GObject introspection data for the GNOME Rounded Blur
  Includes .typelib files for the GNOME Rounded Blur library.
+
+Package: gnome-initial-setup
+Version: 50.0-0utile3
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 3205
+Depends: gnome-settings-daemon (>= 3.24), pkexec (>= 0.103), polkitd (>= 0.103), tecla (>= 45~rc), gnome-control-center-data, systemd | systemd-standalone-sysusers | systemd-sysusers, libaccountsservice0 (>= 0.6.29), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.34), libdrm2 (>= 2.4.3), libfontconfig1 (>= 2.12.6), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgdm1 (>= 3.8.3), libgeoclue-2-0 (>= 2.6.0), libgeocode-glib-2-0 (>= 0.99.1), libglib2.0-0t64 (>= 2.80.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-desktop-4-2t64 (>= 3.17.92), libgnome-qr-gtk-4-0 (>= 44.5-1ubuntu1), libgtk-4-1 (>= 4.17.0), libgweather-4-0t64 (>= 4.1), libharfbuzz0b (>= 0.6.0), libibus-1.0-5 (>= 1.5.2), libinsights0 (>= 0.6.0), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libnm0 (>= 1.2), libnma-gtk4-0 (>= 1.8.34), libpango-1.0-0 (>= 1.32.5), libpolkit-gobject-1-0 (>= 0.103), libpwquality1 (>= 1.1.0), libwebkitgtk-6.0-4 (>= 2.37.1)
+Recommends: accountsservice, geoclue-2.0 (>= 2.6.0), language-selector-common
+Suggests: gdm3
+Breaks: gnome-session-bin (<< 50~)
+Homepage: https://git.gnome.org/browse/gnome-initial-setup/
+Priority: optional
+Section: gnome
+Filename: pool/main/g/gnome-initial-setup/gnome-initial-setup_50.0-0utile3_amd64.deb
+Size: 884694
+SHA256: d94cf3da8e025d1d53bd928a4ce65713c45c8e786394aa0fc9481ba22e468786
+SHA1: 87baec2efe6c108297705c74bfc1163012d92a18
+MD5sum: 6c33215d3e7b960f90a8b517f9981639
+Description: Initial GNOME system setup helper
+ After acquiring or installing a new system there are a few essential things
+ to set up before use. GNOME Initial Setup aims to provide a simple, easy,
+ and safe way to prepare a new system.
+ .
+ GNOME Initial Setup runs the first time you log in to the GNOME desktop
+ and lets you easily configure your language, keyboard layout, online accounts
+ integration, and more.
+ .
+ If you want to configure these things at any other time, run the Settings app.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 
 Package: gnome-rounded-blur-dev
 Source: gnome-rounded-blur
@@ -100,7 +129,7 @@ Description: library providing corner radius support for GNOME extensions
 
 Package: motd-news-config
 Source: base-files
-Version: 14ubuntu6utile7.6
+Version: 14ubuntu6utile7.11
 Architecture: all
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Installed-Size: 52
@@ -108,11 +137,11 @@ Breaks: base-files (<< 11ubuntu11)
 Replaces: base-files (<< 11ubuntu11)
 Priority: optional
 Section: admin
-Filename: pool/main/b/base-files/motd-news-config_14ubuntu6utile7.6_all.deb
-Size: 38458
-SHA256: 2231b10897ea94157a6a11f795516d1fa8c186f69a34ed796db3a0b1452d7a6a
-SHA1: 24e28a25127b54da2131a861e9795ac9c8a06222
-MD5sum: 9aa06555a707a4d534306ac806f29f02
+Filename: pool/main/b/base-files/motd-news-config_14ubuntu6utile7.11_all.deb
+Size: 38790
+SHA256: 552f2352f7aa9353c791114203288c5fb5f467b231c6cd303d841d76c87952f8
+SHA1: e452069be382c0c336c53b3a248d7266ae7f0c53
+MD5sum: 8d5f3da69d54cb1f22ce158b40d4c6f6
 Description: Configuration for motd-news shipped in base-files
  This package contains the configuration read by the motd-news script
  shipped in the base-files package.
@@ -159,18 +188,18 @@ MD5sum: 60c83a5bc61a05639c6120e01f8fb883
 Description: Utile Desktop metapackage
 
 Package: utile-gnome-defaults
-Version: 26.0.27
+Version: 26.0.28
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 450
+Installed-Size: 431
 Depends: gnome-shell, pulseaudio-utils, yaru-theme-sound
 Priority: optional
 Section: x11
-Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.27_all.deb
-Size: 307058
-SHA256: 7f30865bf7d5ff540a2b6c549a1341a79878912baf296aba550f8caf5519b22c
-SHA1: 6122a3d643c02be042161749ad4805ff1a394d0a
-MD5sum: 8f7be1362e22663d371046be80396bd9
+Filename: pool/main/u/utile-gnome-defaults/utile-gnome-defaults_26.0.28_all.deb
+Size: 306648
+SHA256: fca3a8bb7d942ce0f86a78a215b87e233ea0ebbceec95e02ad0afa9be2e4b85e
+SHA1: d5e57504f7e88a0b36631f56bdc6963e719bff82
+MD5sum: 797fe6be22543d024fd8073c1f6b6826
 Description: Utile OS Default GNOME Configurations
  Includes default user settings and most UI/UX modifications for Utile OS.
  .
@@ -193,32 +222,32 @@ MD5sum: 01ca871369906df346fc496da960ff8b
 Description: Utile OS Default GNOME Shell Extensions
 
 Package: utile-grub-theme
-Version: 26.0~beta6-1
+Version: 26.0.0
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 244
+Installed-Size: 272
 Depends: grub-common, grub2-common, python3
 Priority: optional
 Section: admin
-Filename: pool/main/u/utile-grub-theme/utile-grub-theme_26.0~beta6-1_all.deb
-Size: 91046
-SHA256: e29f1ed97d526d4196087159e8e02773acb4dc5fe4f5d9fbac91de3569039e54
-SHA1: 4e1cc7dba1a2e5a14751a3a15c17547b5132e4e2
-MD5sum: 560b73477e261e63c2d91e1225f9cc86
+Filename: pool/main/u/utile-grub-theme/utile-grub-theme_26.0.0_all.deb
+Size: 99560
+SHA256: 392d169f37973d760b7965a20ba7c117e4503bc894129717d08cb890cb7caa79
+SHA1: 4b5de04e62bc255ddda5dbe8e102e171b87ce70a
+MD5sum: bbe2185b2f79d34a370e17e9cc829a14
 Description: Utile OS GRUB theme and fonts
 
 Package: utile-keyring
-Version: 2026.08.06.1
+Version: 2026.08.06.2
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 11
+Installed-Size: 12
 Priority: important
 Section: misc
-Filename: pool/main/u/utile-keyring/utile-keyring_2026.08.06.1_all.deb
-Size: 3302
-SHA256: e7a802609b2ba8b91737de8d062dd057b2869441f48735bbcc0e05daf2f4d390
-SHA1: 559134109edcbc6dbda21523b2830dae109d24b5
-MD5sum: a664f6a5cef08ff876c97c653e674154
+Filename: pool/main/u/utile-keyring/utile-keyring_2026.08.06.2_all.deb
+Size: 3518
+SHA256: e523aae24a9a3ca94fe985134cac48b0684480e9f952feb1b78c3aa58bc4fc71
+SHA1: d9979f3f9bbca3e2eaabc8759882f44bc3490040
+MD5sum: e65a14c860a8cf6c8deb2fddbf4b071a
 Description: GnuPG keys of the Utile archive
 
 Package: utile-music

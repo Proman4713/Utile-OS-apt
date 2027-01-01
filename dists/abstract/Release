@@ -3,13 +3,13 @@ Label: Utile OS
 Suite: abstract
 Codename: abstract
 Version: 26
-Date: Thu, 31 Dec 2026 17:37:14 UTC
+Date: Fri, 01 Jan 2027 02:39:44 UTC
 Architectures: amd64
 Components: main universe upstream
 Description: Official Repository for Utile 26.04 (Abstract Assembly)
 MD5Sum:
- c3be4bd897400f68128a83a8c2f3c677 10432 main/binary-amd64/Packages
- ac54172d5dea02d7e77cdfb3a8a0b593 3772 main/binary-amd64/Packages.gz
+ 12c999d40ee17f78bd3cf046349c0efd 12577 main/binary-amd64/Packages
+ 8c4e2c3a472e4d8ca07757f34a8a14e3 4579 main/binary-amd64/Packages.gz
  8b32619ef7e42911f5d1f854fb69090f 168 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 universe/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 universe/binary-amd64/Packages.gz
@@ -18,8 +18,8 @@ MD5Sum:
  174e780789fa9ebb9b1bc86b2bf49ca5 3382 upstream/binary-amd64/Packages.gz
  d0b7de9518d1cc1a56bf21bfaf6acfbe 172 upstream/binary-amd64/Release
 SHA1:
- 2f56d4f4e586a2c8d9b188f19c81a15eb9691842 10432 main/binary-amd64/Packages
- 16372fe0061f8d767cab085e878273f51a283984 3772 main/binary-amd64/Packages.gz
+ b27bc5a56c4084ecf3891ed4c9d1acf3832ecfa6 12577 main/binary-amd64/Packages
+ 4482ee3d29c7398c260b9701868c38a6884db50e 4579 main/binary-amd64/Packages.gz
  0d5a103fd7ae46f401b87083eb7fe7b2aab8c41d 168 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 universe/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 universe/binary-amd64/Packages.gz
@@ -28,8 +28,8 @@ SHA1:
  06671f88e631fb0ebb5a70978bd3e7ff18cad7ae 3382 upstream/binary-amd64/Packages.gz
  92930fa668919b5e243bfb3287d8beb9b461aac3 172 upstream/binary-amd64/Release
 SHA256:
- ba665d9178d42e45c610b3cbfe25506782c53a8096892e38b5e63f70ae8bb7dd 10432 main/binary-amd64/Packages
- bc4a08837e8f655fc9cb63f8a32543d9656dd545b075e3779e369a9ae2945835 3772 main/binary-amd64/Packages.gz
+ d5d6de039df5a102130c11c2345785a4e666932010abc7abc2a2e6a9b6e6c5e5 12577 main/binary-amd64/Packages
+ 41d6addab53f2f36add9d7752e36d4e20c99db807e78f71f45f01dc6e1ff8b50 4579 main/binary-amd64/Packages.gz
  c6b88820ce3ba5193bb68ba5fcb6e9e3f54f084d8875dec6f2acd262f947f0de 168 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 universe/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 universe/binary-amd64/Packages.gz
