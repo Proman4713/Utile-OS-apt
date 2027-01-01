@@ -1,9 +1,9 @@
 Package: base-files
-Version: 14ubuntu6utile7.5
+Version: 14ubuntu6utile7.12
 Architecture: amd64
 Essential: yes
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
-Installed-Size: 496
+Installed-Size: 501
 Pre-Depends: awk
 Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)
 Breaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)
@@ -12,11 +12,11 @@ Provides: base, usr-is-merged
 Multi-Arch: foreign
 Priority: required
 Section: admin
-Filename: pool/upstream/b/base-files/base-files_14ubuntu6utile7.5_amd64.deb
-Size: 108510
-SHA256: 56574e6d6042c4f1a4ecb72cf174f1b973d2561dc1fb2975a9aed591526841db
-SHA1: 43d116f0cdeb89fc8f3c2b3d25c7a65d8b2de368
-MD5sum: 380872f4a9b0f090cca2f945d74d5724
+Filename: pool/upstream/b/base-files/base-files_14ubuntu6utile7.12_amd64.deb
+Size: 109760
+SHA256: fd43089be18d9e17e7e882e979183c528400c993a88ef0691edcdcad500200d7
+SHA1: e2f91820fe0af91d1744c82699b8f778b0ce9c75
+MD5sum: e8e191a64ed5597921d4f97619b45652
 Description: Debian base system miscellaneous files
  This package contains the basic filesystem hierarchy of a Debian system, and
  several important miscellaneous files, such as /etc/debian_version,
@@ -75,7 +75,7 @@ Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.aliot
 
 Package: motd-news-config
 Source: base-files
-Version: 14ubuntu6utile7.5
+Version: 14ubuntu6utile7.12
 Architecture: all
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Installed-Size: 52
@@ -83,11 +83,11 @@ Breaks: base-files (<< 11ubuntu11)
 Replaces: base-files (<< 11ubuntu11)
 Priority: optional
 Section: admin
-Filename: pool/upstream/b/base-files/motd-news-config_14ubuntu6utile7.5_all.deb
-Size: 38412
-SHA256: 85ba91bdd014b267a4b2491d4c5745591d0a83e55f5cbb511288a96d79ad93d8
-SHA1: 9feccb681390735d083e2857b72d37d5ce5e7590
-MD5sum: 3195739de0977dd8faebeebc079dec67
+Filename: pool/upstream/b/base-files/motd-news-config_14ubuntu6utile7.12_all.deb
+Size: 38830
+SHA256: 07d1354cc2c96493d098f11eacf2a06cac80b561ade56383cb0a9f81985231c6
+SHA1: 219abef86b1c5378afd01adb147ee3404be35961
+MD5sum: 1451a789128ba4b4514716938f945b05
 Description: Configuration for motd-news shipped in base-files
  This package contains the configuration read by the motd-news script
  shipped in the base-files package.
@@ -97,7 +97,7 @@ Original-Maintainer: Santiago Vila <sanvila@debian.org>
 
 Package: python-apt-common
 Source: python-apt
-Version: 3.1.0ubuntu1.1-1utile1
+Version: 3.1.0ubuntu1.1-1utile2
 Architecture: all
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Installed-Size: 527
@@ -107,11 +107,11 @@ Replaces: python-apt (<< 0.7.98+nmu1)
 Multi-Arch: foreign
 Priority: optional
 Section: python
-Filename: pool/upstream/p/python-apt/python-apt-common_3.1.0ubuntu1.1-1utile1_all.deb
-Size: 72450
-SHA256: 261bcb8a80cdbbfdc3512b8f1af18e6d0772c528ee589dbf6c2fcd7668fb771d
-SHA1: 435c07b50d3ad86fcdc0efb2f0c455d14a8ee877
-MD5sum: e33448de073bf85d7690e66deba18822
+Filename: pool/upstream/p/python-apt/python-apt-common_3.1.0ubuntu1.1-1utile2_all.deb
+Size: 72558
+SHA256: d5e590347947278bfcfa8c295745c2e0e1dd9664774e003d4c3c6f3ef494005d
+SHA1: 9544a3439e640e126095db9c2e3276fa419e1a8d
+MD5sum: 7493a3f50d9cb72b32f7d4f0cc3a10fe
 Description: Python interface to libapt-pkg (locales)
  The apt_pkg Python interface will provide full access to the internal
  libapt-pkg structures allowing Python programs to easily perform a
@@ -122,19 +122,19 @@ Original-Maintainer: APT Development Team <deity@lists.debian.org>
 
 Package: python-apt-dev
 Source: python-apt
-Version: 3.1.0ubuntu1.1-1utile1
+Version: 3.1.0ubuntu1.1-1utile2
 Architecture: all
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Installed-Size: 54
-Depends: python3-apt (>= 3.1.0ubuntu1.1-1utile1), libapt-pkg-dev (>= 0.7.10)
+Depends: python3-apt (>= 3.1.0ubuntu1.1-1utile2), libapt-pkg-dev (>= 0.7.10)
 Recommends: python3-dev
 Priority: optional
 Section: python
-Filename: pool/upstream/p/python-apt/python-apt-dev_3.1.0ubuntu1.1-1utile1_all.deb
-Size: 12942
-SHA256: eed28af331977b0e3edcaa497aca663ded855213fc4bb9cb75c323ac25eca4d9
-SHA1: 694451c327e351cadaf898c73f6b0d6071404414
-MD5sum: 03ccb15b009e5d6fcf9b7bc068d8a328
+Filename: pool/upstream/p/python-apt/python-apt-dev_3.1.0ubuntu1.1-1utile2_all.deb
+Size: 12984
+SHA256: 7c315234f35ae6493a49c286f51f3675b08307cca27fcb6c4ac3224245f4b73d
+SHA1: 05c808811c98e0d6f4517c6bdbf0499a907427ff
+MD5sum: 349303917b82e45f4a04b2dd2afcd5bb
 Description: Python interface to libapt-pkg (development files)
  The apt_pkg Python interface will provide full access to the internal
  libapt-pkg structures allowing Python programs to easily perform a
@@ -146,20 +146,20 @@ Original-Maintainer: APT Development Team <deity@lists.debian.org>
 
 Package: python-apt-doc
 Source: python-apt
-Version: 3.1.0ubuntu1.1-1utile1
+Version: 3.1.0ubuntu1.1-1utile2
 Architecture: all
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
-Installed-Size: 2371
+Installed-Size: 2372
 Depends: libjs-jquery, libjs-underscore, libjs-sphinxdoc (>= 8.2)
 Enhances: python-apt
 Replaces: python-apt (<< 0.7.94)
 Priority: optional
 Section: doc
-Filename: pool/upstream/p/python-apt/python-apt-doc_3.1.0ubuntu1.1-1utile1_all.deb
-Size: 191396
-SHA256: 5e23fb9d9806eef9b8f8113209b08924fb4371aaecd5b8b4c5d72401a2dd1cc7
-SHA1: e844a8ccf34a29a6d736fe64bb632cf11596ee03
-MD5sum: c262ec9f2ffc2593ceed9e61af43b92d
+Filename: pool/upstream/p/python-apt/python-apt-doc_3.1.0ubuntu1.1-1utile2_all.deb
+Size: 191552
+SHA256: b8d58f86e3f838ef58e2ea4ce1316d5f7c7615e7a26f72b68035ec43eb3c6bd1
+SHA1: d4c56be0df28c82af20f2473860a6f1b5626a935
+MD5sum: 44c0abafeac79597a38bafba0d12ef18
 Description: Python interface to libapt-pkg (API documentation)
  The apt_pkg Python interface will provide full access to the internal
  libapt-pkg structures allowing Python programs to easily perform a
@@ -170,7 +170,7 @@ Original-Maintainer: APT Development Team <deity@lists.debian.org>
 
 Package: python3-apt
 Source: python-apt
-Version: 3.1.0ubuntu1.1-1utile1
+Version: 3.1.0ubuntu1.1-1utile2
 Architecture: amd64
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Installed-Size: 686
@@ -182,11 +182,11 @@ Replaces: python-apt (<< 0.7.98+nmu1)
 Multi-Arch: allowed
 Priority: optional
 Section: python
-Filename: pool/upstream/p/python-apt/python3-apt_3.1.0ubuntu1.1-1utile1_amd64.deb
-Size: 165518
-SHA256: 0c638309ce491a16b8c819747453e00197afa4b60f6f9f5f9ced12092ed196b7
-SHA1: eac6a5af9e1b371b64bf623377f90509b976b3ec
-MD5sum: eba14b8a2470d36a8827c52713218e5f
+Filename: pool/upstream/p/python-apt/python3-apt_3.1.0ubuntu1.1-1utile2_amd64.deb
+Size: 165572
+SHA256: 684b8445f26987f22d273099c427bfea81f5ebf7b736115f4d4100cbe5729d0e
+SHA1: 2fb95b3ce3d594de6c8f6eba85bc3bdeea87154a
+MD5sum: 2471ac3572a83ac9ed5b87e9eb4a2934
 Description: Python 3 interface to libapt-pkg
  The apt_pkg Python 3 interface will provide full access to the internal
  libapt-pkg structures allowing Python 3 programs to easily perform a

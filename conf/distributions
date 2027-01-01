@@ -2,8 +2,8 @@ Origin: Utile OS
 Label: Utile OS
 Codename: abstract
 Suite: abstract
-Version: 26
+Version: 27
 Architectures: amd64
 Components: main universe upstream
-Description: Official Repository for Utile 26.04 (Abstract Assembly)
+Description: Official Repository for Utile 27 (Abstract Assembly)
 SignWith: 2351BF806ABC22F8
