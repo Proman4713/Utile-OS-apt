@@ -190,7 +190,7 @@ MD5sum: 0fdfe5c628568ed1756be88172b16b9a
 Description: Utile Music is an elegant music player for Linux designed for Utile OS
 
 Package: utile-wallpapers
-Version: 26.0.1
+Version: 27.0.0
 Architecture: amd64
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
 Installed-Size: 23860
@@ -199,10 +199,10 @@ Replaces: ubuntu-wallpapers
 Provides: ubuntu-wallpapers
 Priority: optional
 Section: graphics
-Filename: pool/main/u/utile-wallpapers/utile-wallpapers_26.0.1_amd64.deb
-Size: 24377122
-SHA256: ab41d8723cd9ef519440f9ebb677bdc1bc57b9669236d03bb96de0c6e820600c
-SHA1: b9d13352d2aac8ee13fc8f9d08b007dd995b5c5f
-MD5sum: 95a1ff7273a3a2dcea6d5704b628b6fd
-Description: Wallpaper configuration for Utile OS 26 Abstract Assembly
+Filename: pool/main/u/utile-wallpapers/utile-wallpapers_27.0.0_amd64.deb
+Size: 24376702
+SHA256: f22ac84c7fc6f1b42356c64051ad1c9db7980b67ea1074f44ad0c8199beb6afb
+SHA1: 8370e4c9131dc3fd1c98e3bb59d4f8080e6bfbaa
+MD5sum: 8a40c8b23f875fb84dc6352ce4b69861
+Description: Wallpaper configuration for Utile OS 27 Abstract Assembly
 

@@ -6,13 +6,13 @@ Label: Utile OS
 Suite: abstract
 Codename: abstract
 Version: 27
-Date: Fri, 01 Jan 2027 13:55:21 UTC
+Date: Fri, 01 Jan 2027 13:56:24 UTC
 Architectures: amd64
 Components: main universe upstream
 Description: Official Repository for Utile 27 (Abstract Assembly)
 MD5Sum:
- 0fc5c3359c0708b1740c8837747f0b3a 8447 main/binary-amd64/Packages
- 8b44c3a023ee910f67b093c2b7313ff7 3013 main/binary-amd64/Packages.gz
+ 86b60488e0da5caa9655196440f1afd6 8447 main/binary-amd64/Packages
+ 958bfc13d1353e68c961ac34c72809fb 3015 main/binary-amd64/Packages.gz
  bd241136ddf49bc66cdabc4ca45db544 165 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 universe/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 universe/binary-amd64/Packages.gz
@@ -21,8 +21,8 @@ MD5Sum:
  11abbace1a1d33c277cd91d37d5c7370 3379 upstream/binary-amd64/Packages.gz
  451a09d08f35a114529dc81d3d5a3353 169 upstream/binary-amd64/Release
 SHA1:
- 3842953804eae7f65a200c134146fc743e653b13 8447 main/binary-amd64/Packages
- c9c7d5b879ccd1e07f11f90cf2b545ac657309e2 3013 main/binary-amd64/Packages.gz
+ 41dc8857fa130a363ab17e75a593d0e0f9b43398 8447 main/binary-amd64/Packages
+ e4322474d4976cb04716e5866fe30bfb203a5e3a 3015 main/binary-amd64/Packages.gz
  e54dffe5a574137ae76f66953722b8da975e35be 165 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 universe/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 universe/binary-amd64/Packages.gz
@@ -31,8 +31,8 @@ SHA1:
  c3a5bcc57fee00a48fbc22c37160b1dabde0e662 3379 upstream/binary-amd64/Packages.gz
  a936ba2cf5145326cb503e5a64ddc03fa06556d9 169 upstream/binary-amd64/Release
 SHA256:
- a95de5e4c02d56229bc7838ffea6f6dc69f2b9a397eaad1779a4e846ee3f540b 8447 main/binary-amd64/Packages
- 800583e2941a843929e4cdbd47f4af0942739a927652fe1f56b2104883307d0d 3013 main/binary-amd64/Packages.gz
+ deda0603a706a7699a2ec7a0e24b0df04895fe89585f8fdc3273ebfe842687af 8447 main/binary-amd64/Packages
+ b428af2d6ced004b630a24748fb65714b8069d54f8dadc7afaf38d25840698e9 3015 main/binary-amd64/Packages.gz
  8f8bde53b08ea239c10484c4b1ad2d726ce476c4e1b072c6163721905c2918fa 165 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 universe/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 universe/binary-amd64/Packages.gz
@@ -42,17 +42,17 @@ SHA256:
  b113dd126372a4bc4526b1b8975f956cd84ab09ccb7de959177f5d653d1d8c0c 169 upstream/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1k4yQ4XZjawj6GmmI1G/gGq8IvgFAms3sEkACgkQI1G/gGq8
-IvjSNg/+Ky2D4Jlz9WHDhX2HJ1Vp6qKCVHp7EQUu+Gh078Fiioj5UYec3qwxlJPD
-dxv36YnC/JwsIWjLtHddWDt43eukhh/ZG4l7n7UdZAtE2anTzE3FzThtfNBxbWkW
-fqK+vTZXxvqt0msqLrOB4UANjNpyHqG0dIyTZ+9M99A4/Aoy+VkZBJ+gTKgSKkos
-PoxAv6b02qXoe2il25WsDEe+fbk5Zp42OQiiHm05JSz/uH73v6iK0wzAMEzzYZ45
-U5AkbdkXypIa4SJGUSarmbllvmSvUvAyS7SMu7t9kzpYghTPVKvHQwmK3GzSNtmB
-4mHQWrYkThSkF0QdfetJ03NeIX/Pbyj2Zzo6XMkqFsRyb4fjdG2H1bJ/NAI8K8z4
-4XD+RBOLlO0q3K2nuy/llgmqgN50WU9wKpAfXRcg9xHsoQxUnXoqRCfSKjR06s4+
-VzQw3axL8/xGD07BG8KTGI75ajNG1Hn3y24cJsKFykF/MpTFJngg/5fNAPBL9Jr8
-ORet3wXEzcC4UNAO5xDd7XHzagWOWqEj5yectyLXrEFLmrGlIWZ5/5HlfSIhltY+
-DGX37ZwvNERXFxYQ6sE1ptNNhwdlwO5NF5ZeGB+MLxaiSaUxhc4gp53jVG/wLbfN
-1OQKhDSqQXisZdiUQDxyQ8P+JPHoQkdMD/rSJuEtaRwbDDVszQ4=
-=xWKz
+iQIzBAEBCgAdFiEE1k4yQ4XZjawj6GmmI1G/gGq8IvgFAms3sIgACgkQI1G/gGq8
+Ivi30g//R7AM/2JqEm67hkuqL7NUaYmVSMXaGbTcyALQUyOE8a+kUSH9G4wPAUaP
+vk/wvX6ZMHelBHN2xcUBzGTbRJrb5qMVwfvq9B2qJgSDyWwhogmT9DA8jKBKO0pD
+0hFp1lFoxxmuu522Km9Z6LQxr/w39E5gBe2Cmk4wuaslRhxG76WiaxFkz9NEnP0M
+gfYMZtzEFKnsBa6n+qSa5NCQe3zhu/M9lTfOnsPTrG6ULDwHAqA9xrNME2PdYT2y
+IxB97/arCs20LBMxjBdhz4L1B+QTCuQWnVbMP/3ZgAJfphHFyJamjTQgBULOpLHw
+2YKdo3E/0gxPPqEmHnrxMpMOuKQV9H1ZZKlOT1wRx1uLNofg3m/S95qyrvUuuR/E
+PsDc4EU3Mvo4xOkh2pae1OVVn1Ca8H/4FgO3B7/FSLtQBeq22l/oMfxgOrphP8Wv
+3Sg3hTmj7OOp9tA22kXWOoOn7Vy50W9HeIIpq9kOEQL/NtHSZfwLVde970PIQss0
+qVIOBhW6IsrBCnbSMS1GlQpWP49rnZzky0IQzs9nTW5qamJXE+q7UJda8tup8cPU
+Ihqb+tszB8KuB9olHZtZo3Z7gNHqPG14ViU+3Hv6MELWQmk6zox1y6DQfjsB8w2x
+QiGjkAknA4O+WS7IokzNLoSbArD+vjyoZNJ59FGiqMTVFNLl46c=
+=xg1H
 -----END PGP SIGNATURE-----
