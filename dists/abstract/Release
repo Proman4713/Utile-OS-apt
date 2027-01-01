@@ -3,37 +3,37 @@ Label: Utile OS
 Suite: abstract
 Codename: abstract
 Version: 27
-Date: Fri, 01 Jan 2027 13:51:33 UTC
+Date: Fri, 01 Jan 2027 13:55:21 UTC
 Architectures: amd64
 Components: main universe upstream
 Description: Official Repository for Utile 27 (Abstract Assembly)
 MD5Sum:
- 49a32f3a0ac64ce0e550b0f625a12b93 10600 main/binary-amd64/Packages
- dc0f2cc31f61dae0494bcf2e80a62f7f 3893 main/binary-amd64/Packages.gz
+ 0fc5c3359c0708b1740c8837747f0b3a 8447 main/binary-amd64/Packages
+ 8b44c3a023ee910f67b093c2b7313ff7 3013 main/binary-amd64/Packages.gz
  bd241136ddf49bc66cdabc4ca45db544 165 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 universe/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 universe/binary-amd64/Packages.gz
  be54775f8872c42764da235936b63502 169 universe/binary-amd64/Release
- 0effb9010900d17509c149b020c237d7 9422 upstream/binary-amd64/Packages
- af09c6250d804866f719c864461481af 3375 upstream/binary-amd64/Packages.gz
+ 6d6f3f53addde941cb7a0d01be394e1b 9422 upstream/binary-amd64/Packages
+ 11abbace1a1d33c277cd91d37d5c7370 3379 upstream/binary-amd64/Packages.gz
  451a09d08f35a114529dc81d3d5a3353 169 upstream/binary-amd64/Release
 SHA1:
- b315f6ee6e625c74b2ca9f1674869f14575cf1ca 10600 main/binary-amd64/Packages
- f1e6327552e11cc6e6fbd427d74d147a91da139c 3893 main/binary-amd64/Packages.gz
+ 3842953804eae7f65a200c134146fc743e653b13 8447 main/binary-amd64/Packages
+ c9c7d5b879ccd1e07f11f90cf2b545ac657309e2 3013 main/binary-amd64/Packages.gz
  e54dffe5a574137ae76f66953722b8da975e35be 165 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 universe/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 universe/binary-amd64/Packages.gz
  e38d6a8e2a9c5fb74a5a072653a72a42054d0a53 169 universe/binary-amd64/Release
- 75628c9ace3f1e63fc16dd1a584826afc62b4cd9 9422 upstream/binary-amd64/Packages
- afb2af13021c00c55e1ba47c5201fbfef2831949 3375 upstream/binary-amd64/Packages.gz
+ ea38b19c58c84d3b86baab60905aa36cf0406ffe 9422 upstream/binary-amd64/Packages
+ c3a5bcc57fee00a48fbc22c37160b1dabde0e662 3379 upstream/binary-amd64/Packages.gz
  a936ba2cf5145326cb503e5a64ddc03fa06556d9 169 upstream/binary-amd64/Release
 SHA256:
- af24816a9c735484087f9b2a49553e571cee5c976ebbd9a6ba2fe9ea8fc991b9 10600 main/binary-amd64/Packages
- e820bc0c27791890478acc2379c03e54594a9754499a7d4b157fdae7d516129d 3893 main/binary-amd64/Packages.gz
+ a95de5e4c02d56229bc7838ffea6f6dc69f2b9a397eaad1779a4e846ee3f540b 8447 main/binary-amd64/Packages
+ 800583e2941a843929e4cdbd47f4af0942739a927652fe1f56b2104883307d0d 3013 main/binary-amd64/Packages.gz
  8f8bde53b08ea239c10484c4b1ad2d726ce476c4e1b072c6163721905c2918fa 165 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 universe/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 universe/binary-amd64/Packages.gz
  2ae593a2c43ab492bcd9ba49df24f40d9a252a0f9ae53e5a44568d938902f900 169 universe/binary-amd64/Release
- 92f1eda57c73ce033affae124e417ff11255278dbbe684e9521e82df7d027e1b 9422 upstream/binary-amd64/Packages
- 0387b425430e6d221ed5c9afd75f54d0eb8360757dd2380ac501496073c9de1c 3375 upstream/binary-amd64/Packages.gz
+ 0fd762c0db112cf4e178bbae7aee33464080f75619d3ad0b7810d2af579d5a2b 9422 upstream/binary-amd64/Packages
+ 465c3d33f7d13240c0e85795488cc05ee787f1debcab238c5c91ba062fa33a9e 3379 upstream/binary-amd64/Packages.gz
  b113dd126372a4bc4526b1b8975f956cd84ab09ccb7de959177f5d653d1d8c0c 169 upstream/binary-amd64/Release
