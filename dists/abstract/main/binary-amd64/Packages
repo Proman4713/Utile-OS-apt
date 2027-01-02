@@ -14,19 +14,19 @@ MD5sum: 4b31a0672b9744e07a34182a0a8d4e22
 Description: A simple C utility that creates a template GNOME shell extension or GTK4 application
 
 Package: fotema
-Version: 2.5.2-utile1
+Version: 2.5.2-utile3
 Architecture: amd64
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
-Installed-Size: 28530
-Depends: dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.6~beta), libavcodec62 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.74.0), libgtk-4-1 (>= 4.15.4), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgcodecs410 (>= 4.10.0+dfsg), libopencv-objdetect410 (>= 4.10.0+dfsg), libseccomp2 (>= 2.1.0), libshumate-1.0-1 (>= 1.0.0~alpha.1+20220818), libstdc++6 (>= 5.2), libswscale9 (>= 7:8.0.1)
+Installed-Size: 28550
+Depends: dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.6~beta), libavcodec62 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.74.0), libgtk-4-1 (>= 4.15.4), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgcodecs410 (>= 4.10.0+dfsg), libopencv-objdetect410 (>= 4.10.0+dfsg), libseccomp2 (>= 2.1.0), libshumate-1.0-1 (>= 1.0.0~alpha.1+20220818), libstdc++6 (>= 5.2), libswscale9 (>= 7:8.0.1), xdg-desktop-portal-gnome
 Homepage: https://github.com/blissd/fotema
 Priority: optional
 Section: gnome
-Filename: pool/main/f/fotema/fotema_2.5.2-utile1_amd64.deb
-Size: 7759366
-SHA256: 202a08767ac566c186db7524f3b5e9f047c166a53a34aa586d96f34fbf2d73ce
-SHA1: b181650533ab6fed1f57782705e01368435939a1
-MD5sum: 299954a3d03f6298bb1161b825be4de2
+Filename: pool/main/f/fotema/fotema_2.5.2-utile3_amd64.deb
+Size: 7765418
+SHA256: 691da5b46afbfbc0850ead055462ff668ff0d84ea7ed1f80e09c9c48c6c39deb
+SHA1: 5162607f06bb6b2cfc2933a97ad7af7f2f823d98
+MD5sum: 144ce433a848174a003adfb3a90c3882
 Description: Default Utile OS gallery app
  Gallery app for those who want their photos to live on their devices.
  Why enjoy your photo library with Fotema?
@@ -122,19 +122,19 @@ Description: Utile OS Calamares Settings and Branding
  GNOME desktop environment.
 
 Package: utile-desktop
-Version: 26.0.3
+Version: 27.0.0
 Architecture: all
 Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
 Installed-Size: 7
 Depends: base-files
-Recommends: fastfetch, nala, utile-gnome-defaults, utile-gnome-shell-extensions, utile-grub-theme, utile-keyring, utile-music, utile-wallpapers
+Recommends: fastfetch, fotema, nala, utile-gnome-defaults, utile-gnome-shell-extensions, utile-grub-theme, utile-keyring, utile-music, utile-wallpapers
 Priority: optional
 Section: metapackages
-Filename: pool/main/u/utile-desktop/utile-desktop_26.0.3_all.deb
-Size: 1314
-SHA256: e82d9e4383d611b3a2429a7dcdfe989f772c7c9a1038f60faf97e196b708bb06
-SHA1: 65b2bce0fb3455a2465cafd8dd1a12460750dddd
-MD5sum: 60c83a5bc61a05639c6120e01f8fb883
+Filename: pool/main/u/utile-desktop/utile-desktop_27.0.0_all.deb
+Size: 1356
+SHA256: 8f6f9bdf13b75fda66b770379e49ca3b5f459bd7be7e50b3dc2332dca418d21f
+SHA1: 7750c8156ef6d8482598c88ebaefc2d984079f02
+MD5sum: abe4942eb68eabedd06d8e97e5e341dc
 Description: Utile Desktop metapackage
 
 Package: utile-gnome-defaults
