@@ -6,13 +6,13 @@ Label: Utile OS
 Suite: abstract
 Codename: abstract
 Version: 27
-Date: Fri, 01 Jan 2027 13:56:24 UTC
+Date: Sat, 02 Jan 2027 05:57:13 UTC
 Architectures: amd64
 Components: main universe upstream
 Description: Official Repository for Utile 27 (Abstract Assembly)
 MD5Sum:
- 86b60488e0da5caa9655196440f1afd6 8447 main/binary-amd64/Packages
- 958bfc13d1353e68c961ac34c72809fb 3015 main/binary-amd64/Packages.gz
+ 8599eb949540b69518bee759dd048551 9864 main/binary-amd64/Packages
+ 2387cb4de87850d323239fb7ba34b6f4 3509 main/binary-amd64/Packages.gz
  bd241136ddf49bc66cdabc4ca45db544 165 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 universe/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 universe/binary-amd64/Packages.gz
@@ -21,8 +21,8 @@ MD5Sum:
  11abbace1a1d33c277cd91d37d5c7370 3379 upstream/binary-amd64/Packages.gz
  451a09d08f35a114529dc81d3d5a3353 169 upstream/binary-amd64/Release
 SHA1:
- 41dc8857fa130a363ab17e75a593d0e0f9b43398 8447 main/binary-amd64/Packages
- e4322474d4976cb04716e5866fe30bfb203a5e3a 3015 main/binary-amd64/Packages.gz
+ 570f4e75fa94b0e6e18d9bc9ccfcd4a7119898b0 9864 main/binary-amd64/Packages
+ f500b363881c5fb9e64fd789eb649ce438e66480 3509 main/binary-amd64/Packages.gz
  e54dffe5a574137ae76f66953722b8da975e35be 165 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 universe/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 universe/binary-amd64/Packages.gz
@@ -31,8 +31,8 @@ SHA1:
  c3a5bcc57fee00a48fbc22c37160b1dabde0e662 3379 upstream/binary-amd64/Packages.gz
  a936ba2cf5145326cb503e5a64ddc03fa06556d9 169 upstream/binary-amd64/Release
 SHA256:
- deda0603a706a7699a2ec7a0e24b0df04895fe89585f8fdc3273ebfe842687af 8447 main/binary-amd64/Packages
- b428af2d6ced004b630a24748fb65714b8069d54f8dadc7afaf38d25840698e9 3015 main/binary-amd64/Packages.gz
+ b5278c5c3d630933d91bb2f8b674ae53dcec751347ac7f9b73e0540a3331cc90 9864 main/binary-amd64/Packages
+ 2e83793f9bd238ed0863885b461a50cc2baafbda285deb0c35f1251cf8e99029 3509 main/binary-amd64/Packages.gz
  8f8bde53b08ea239c10484c4b1ad2d726ce476c4e1b072c6163721905c2918fa 165 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 universe/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 universe/binary-amd64/Packages.gz
@@ -42,17 +42,17 @@ SHA256:
  b113dd126372a4bc4526b1b8975f956cd84ab09ccb7de959177f5d653d1d8c0c 169 upstream/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1k4yQ4XZjawj6GmmI1G/gGq8IvgFAms3sIgACgkQI1G/gGq8
-Ivi30g//R7AM/2JqEm67hkuqL7NUaYmVSMXaGbTcyALQUyOE8a+kUSH9G4wPAUaP
-vk/wvX6ZMHelBHN2xcUBzGTbRJrb5qMVwfvq9B2qJgSDyWwhogmT9DA8jKBKO0pD
-0hFp1lFoxxmuu522Km9Z6LQxr/w39E5gBe2Cmk4wuaslRhxG76WiaxFkz9NEnP0M
-gfYMZtzEFKnsBa6n+qSa5NCQe3zhu/M9lTfOnsPTrG6ULDwHAqA9xrNME2PdYT2y
-IxB97/arCs20LBMxjBdhz4L1B+QTCuQWnVbMP/3ZgAJfphHFyJamjTQgBULOpLHw
-2YKdo3E/0gxPPqEmHnrxMpMOuKQV9H1ZZKlOT1wRx1uLNofg3m/S95qyrvUuuR/E
-PsDc4EU3Mvo4xOkh2pae1OVVn1Ca8H/4FgO3B7/FSLtQBeq22l/oMfxgOrphP8Wv
-3Sg3hTmj7OOp9tA22kXWOoOn7Vy50W9HeIIpq9kOEQL/NtHSZfwLVde970PIQss0
-qVIOBhW6IsrBCnbSMS1GlQpWP49rnZzky0IQzs9nTW5qamJXE+q7UJda8tup8cPU
-Ihqb+tszB8KuB9olHZtZo3Z7gNHqPG14ViU+3Hv6MELWQmk6zox1y6DQfjsB8w2x
-QiGjkAknA4O+WS7IokzNLoSbArD+vjyoZNJ59FGiqMTVFNLl46c=
-=xg1H
+iQIzBAEBCgAdFiEE1k4yQ4XZjawj6GmmI1G/gGq8IvgFAms4kbwACgkQI1G/gGq8
+IvguZRAAywJot+e+3kz816YKqSJHstmYSqnhybaWM0M93xenB1GOZeGLEBoBuD0u
+AYdKj4uwRnXIMImxWtpipSLAV3ZOj1eSiAxnLP/RGDkPwYnegHZru9WoL2Jfoy3u
+00w+owx6nMayObbhF/KkNfsm/g36dNOqwOVRxTfZtl/Wh/X5sgtV5glyKkHncK4b
+PSR4lauwPjvJP53tqJp4V1laRQ9vJJ3ngmL9imYuIiB5nIbrljjvLJsbLJMdEbCM
+xQKI31noqKrTJp+Gl0ZZMn/HTjAsoQ2ay4qpyycO9VtN8Pt26YCCXP9loJA1tZkl
+xbmCsuPiOAhSi73s5s9d6L8SCErQRDtABQCTOiAyGq4rmEnzaOjI2miwxPRL3nUI
+Q0U/jp3Uxqg9OIfsAiYUTtRbxULL16ST3ZJirssmyNcEK5WXiWwwG0QNyAoRfnkR
+jynmhQJ4il8LMvDkY+5WIOQFQ61TC3LPdm+0PKnblGYXcGV9SmXm8IByOyVkyuPM
+MlavdPtM3O9c5hqssNE+frQu1s3CAHBFyUBShAAMILhxT7WsGlXzVC313HG818oq
+7svliPFgxpmF1kwn94A7ZOwRbwglR0jA7+qMCgZraA/UVvepFbtKCU927/IBfhwz
+luuNFzMWvKLZVbC4SaUED7t9N7TTfaMfseV8iMRsy9sNq0iotYQ=
+=C6s+
 -----END PGP SIGNATURE-----
